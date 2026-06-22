@@ -1,0 +1,17 @@
+{
+  "project": "zj-00003-prize-logistics-tracker",
+  "theme": "追踪奖杯、奖牌、非遗模型和手绘船桨跨批次转运。",
+  "starter": true,
+  "records": [
+    {
+      "id": "sample-001",
+      "name": "示例记录一",
+      "status": "pending"
+    },
+    {
+      "id": "sample-002",
+      "name": "示例记录二",
+      "status": "review"
+    }
+  ]
+}
